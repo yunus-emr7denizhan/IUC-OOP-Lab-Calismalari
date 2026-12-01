@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hafta01_LabAlistirma", "Haf
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hafta01_ArabaMotor", "Hafta01_ArabaMotor\Hafta01_ArabaMotor.csproj", "{34B901DE-48D0-4593-BA6B-A98EF14F8FDF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hafta03_AkilliEvCihazlari", "Hafta03_AkilliEvCihazlari\Hafta03_AkilliEvCihazlari.csproj", "{3C76FF83-EC65-4FBE-AAF2-75A3C0DDAF73}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{34B901DE-48D0-4593-BA6B-A98EF14F8FDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{34B901DE-48D0-4593-BA6B-A98EF14F8FDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{34B901DE-48D0-4593-BA6B-A98EF14F8FDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C76FF83-EC65-4FBE-AAF2-75A3C0DDAF73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C76FF83-EC65-4FBE-AAF2-75A3C0DDAF73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C76FF83-EC65-4FBE-AAF2-75A3C0DDAF73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C76FF83-EC65-4FBE-AAF2-75A3C0DDAF73}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
